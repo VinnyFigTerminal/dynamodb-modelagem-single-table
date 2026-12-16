@@ -31,3 +31,14 @@ aws dynamodb query --table-name CatalogoMusical --index-name PorGenero --key-con
 ```
 
 Resultado esperado: Horizonte e Ponto de Partida. O GSI usa consistência eventual, então os itens podem levar alguns instantes para aparecer.
+
+## Validação no DynamoDB Local
+
+Teste executado com DynamoDB Local 3.3.2 em Docker, usando armazenamento em memória e o endpoint `http://127.0.0.1:18400`. A tabela e o índice ficaram em estado `ACTIVE`, e os cinco itens foram inseridos sem pendências.
+
+| Consulta | Resultado observado |
+| --- | --- |
+| Músicas de Aurora do Sul pela chave da tabela | Horizonte e Maré |
+| Músicas de rock pelo índice `PorGenero` | Horizonte e Ponto de Partida |
+
+Todos os recursos do teste foram criados na instância local.
