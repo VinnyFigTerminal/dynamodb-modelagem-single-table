@@ -1,0 +1,27 @@
+{
+  "CatalogoMusical": [
+    {"PutRequest": {"Item": {
+      "PK": {"S": "ARTISTA#aurora"}, "SK": {"S": "PERFIL"},
+      "nome": {"S": "Aurora do Sul"}
+    }}},
+    {"PutRequest": {"Item": {
+      "PK": {"S": "ARTISTA#aurora"}, "SK": {"S": "MUSICA#01"},
+      "titulo": {"S": "Horizonte"}, "artista": {"S": "Aurora do Sul"},
+      "GSI1PK": {"S": "GENERO#rock"}, "GSI1SK": {"S": "ARTISTA#aurora#MUSICA#01"}
+    }}},
+    {"PutRequest": {"Item": {
+      "PK": {"S": "ARTISTA#aurora"}, "SK": {"S": "MUSICA#02"},
+      "titulo": {"S": "Maré"}, "artista": {"S": "Aurora do Sul"},
+      "GSI1PK": {"S": "GENERO#pop"}, "GSI1SK": {"S": "ARTISTA#aurora#MUSICA#02"}
+    }}},
+    {"PutRequest": {"Item": {
+      "PK": {"S": "ARTISTA#estacao"}, "SK": {"S": "PERFIL"},
+      "nome": {"S": "Estação Norte"}
+    }}},
+    {"PutRequest": {"Item": {
+      "PK": {"S": "ARTISTA#estacao"}, "SK": {"S": "MUSICA#01"},
+      "titulo": {"S": "Ponto de Partida"}, "artista": {"S": "Estação Norte"},
+      "GSI1PK": {"S": "GENERO#rock"}, "GSI1SK": {"S": "ARTISTA#estacao#MUSICA#01"}
+    }}}
+  ]
+}
